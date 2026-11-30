@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.00089
+      "last_mark": 1.00098
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 0.99915
+      "last_mark": 0.99952
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -44,7 +44,7 @@
       "take_profit": 1.1534250000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-11-26T22:20:53.236333+00:00",
-      "last_mark": 1.0943
+      "last_mark": 1.0933
     },
     "USUALUSDT": {
       "signal": "donchian_breakout",
@@ -55,7 +55,7 @@
       "take_profit": 0.012432,
       "usdt_rate": 1.0,
       "opened_at": "2026-11-29T18:48:46.944964+00:00",
-      "last_mark": 0.01184
+      "last_mark": 0.01157
     }
   },
   "history": [
@@ -6326,38 +6326,9 @@
       "equity": 97.6964
     }
   ],
-  "last_run_events": [
-    {
-      "ts": "2026-11-29T18:48:46.944098+00:00",
-      "action": "SELL",
-      "symbol": "JUVUSDT",
-      "price": 0.24056,
-      "stop_loss": 0.24056,
-      "take_profit": 0.2604,
-      "reason": "stop-loss",
-      "pnl": -0.4571,
-      "return_pct": -3.1939,
-      "entry_price": 0.248,
-      "opened_at": "2026-11-29T10:22:07.814630+00:00",
-      "closed_at": "2026-11-29T18:48:46.944122+00:00",
-      "cash_after": 13.8549,
-      "equity": 97.6964
-    },
-    {
-      "ts": "2026-11-29T18:48:46.944974+00:00",
-      "action": "BUY",
-      "symbol": "USUALUSDT",
-      "price": 0.01184,
-      "stop_loss": 0.011485,
-      "take_profit": 0.012432,
-      "reason": "donchian_breakout",
-      "pnl": null,
-      "cash_after": 0.0,
-      "equity": 97.6964
-    }
-  ],
-  "runs": 1614,
-  "updated_at": "2026-11-29T18:48:46.945001+00:00",
-  "equity": 97.6964,
-  "total_return_pct": -2.3036
+  "last_run_events": [],
+  "runs": 1615,
+  "updated_at": "2026-11-30T01:06:19.686677+00:00",
+  "equity": 97.3749,
+  "total_return_pct": -2.6251
 }

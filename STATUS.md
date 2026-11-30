@@ -1,10 +1,10 @@
 # 📊 Paper Trading — Live Status
 
-_Updated **2026-11-29 18:48 UTC** · run #1614 · strategy `donchian_breakout` · SL −3% / TP +5%_
+_Updated **2026-11-30 01:06 UTC** · run #1615 · strategy `donchian_breakout` · SL −3% / TP +5%_
 
 | | |
 |---|---|
-| **Equity** | 🔴 **$97.70**  (-2.30%) |
+| **Equity** | 🔴 **$97.37**  (-2.63%) |
 | Starting cash | $100.00 |
 | Idle cash | $0.00 |
 | Open positions | 5 / 5 |
@@ -14,11 +14,11 @@ _Updated **2026-11-29 18:48 UTC** · run #1614 · strategy `donchian_breakout` �
 
 | Symbol | Entry | Current | Unreal. PnL | Stop-loss | Take-profit |
 |---|---|---|---|---|---|
-| `USDCUSDT` | 1.00088 | 1.00089 | 🟢 +0.00% | 0.970854 | 1.05092 |
-| `USD1USDT` | 0.99991 | 0.99915 | 🔴 -0.08% | 0.969913 | 1.04991 |
+| `USDCUSDT` | 1.00088 | 1.00098 | 🟢 +0.01% | 0.970854 | 1.05092 |
+| `USD1USDT` | 0.99991 | 0.99952 | 🔴 -0.04% | 0.969913 | 1.04991 |
 | `XUSDUSDT` | 1.0014 | 1.001 | 🔴 -0.04% | 0.971358 | 1.05147 |
-| `EURUSDT` | 1.0985 | 1.0943 | 🔴 -0.38% | 1.06554 | 1.15343 |
-| `USUALUSDT` | 0.01184 | 0.01184 | 🟢 +0.00% | 0.0114848 | 0.012432 |
+| `EURUSDT` | 1.0985 | 1.0933 | 🔴 -0.47% | 1.06554 | 1.15343 |
+| `USUALUSDT` | 0.01184 | 0.01157 | 🔴 -2.28% | 0.0114848 | 0.012432 |
 
 ## Recent closed trades (141 total)
 
