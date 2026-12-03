@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.001
+      "last_mark": 1.00171
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 0.99985
+      "last_mark": 0.99977
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -33,7 +33,7 @@
       "take_profit": 1.0514700000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-28T07:16:59.042459+00:00",
-      "last_mark": 1.0011
+      "last_mark": 1.0016
     },
     "EURUSDT": {
       "signal": "donchian_breakout",
@@ -44,18 +44,18 @@
       "take_profit": 1.1534250000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-11-26T22:20:53.236333+00:00",
-      "last_mark": 1.0875
+      "last_mark": 1.084
     },
-    "GIGGLEUSDT": {
+    "CRWDBUSDT": {
       "signal": "donchian_breakout",
-      "entry_price": 20.6,
-      "units": 0.6504380426583282,
-      "notional": 13.412436114876437,
-      "stop_loss": 19.982,
-      "take_profit": 21.630000000000003,
+      "entry_price": 260.63,
+      "units": 0.049768145875436,
+      "notional": 12.984055915430314,
+      "stop_loss": 252.81109999999998,
+      "take_profit": 273.6615,
       "usdt_rate": 1.0,
-      "opened_at": "2026-11-30T09:51:41.063753+00:00",
-      "last_mark": 20.7
+      "opened_at": "2026-12-03T12:35:17.691267+00:00",
+      "last_mark": 260.63
     }
   },
   "history": [
@@ -2330,6 +2330,22 @@
       "closed_at": "2026-11-30T09:51:41.063194+00:00",
       "cash_after": 13.4124,
       "equity": 97.2381
+    },
+    {
+      "ts": "2026-12-03T12:35:17.689556+00:00",
+      "action": "SELL",
+      "symbol": "GIGGLEUSDT",
+      "price": 19.982,
+      "stop_loss": 19.982,
+      "take_profit": 21.63,
+      "reason": "stop-loss",
+      "pnl": -0.4284,
+      "return_pct": -3.1939,
+      "entry_price": 20.6,
+      "opened_at": "2026-11-30T09:51:41.063753+00:00",
+      "closed_at": "2026-12-03T12:35:17.689580+00:00",
+      "cash_after": 12.9841,
+      "equity": 96.7059
     }
   ],
   "events": [
@@ -6368,11 +6384,68 @@
       "pnl": null,
       "cash_after": 0.0,
       "equity": 97.2381
+    },
+    {
+      "ts": "2026-12-03T12:35:17.689556+00:00",
+      "action": "SELL",
+      "symbol": "GIGGLEUSDT",
+      "price": 19.982,
+      "stop_loss": 19.982,
+      "take_profit": 21.63,
+      "reason": "stop-loss",
+      "pnl": -0.4284,
+      "return_pct": -3.1939,
+      "entry_price": 20.6,
+      "opened_at": "2026-11-30T09:51:41.063753+00:00",
+      "closed_at": "2026-12-03T12:35:17.689580+00:00",
+      "cash_after": 12.9841,
+      "equity": 96.7059
+    },
+    {
+      "ts": "2026-12-03T12:35:17.691275+00:00",
+      "action": "BUY",
+      "symbol": "CRWDBUSDT",
+      "price": 260.63,
+      "stop_loss": 252.8111,
+      "take_profit": 273.6615,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 0.0,
+      "equity": 96.7059
     }
   ],
-  "last_run_events": [],
-  "runs": 1619,
-  "updated_at": "2026-12-02T10:07:24.128117+00:00",
-  "equity": 97.2307,
-  "total_return_pct": -2.7693
+  "last_run_events": [
+    {
+      "ts": "2026-12-03T12:35:17.689556+00:00",
+      "action": "SELL",
+      "symbol": "GIGGLEUSDT",
+      "price": 19.982,
+      "stop_loss": 19.982,
+      "take_profit": 21.63,
+      "reason": "stop-loss",
+      "pnl": -0.4284,
+      "return_pct": -3.1939,
+      "entry_price": 20.6,
+      "opened_at": "2026-11-30T09:51:41.063753+00:00",
+      "closed_at": "2026-12-03T12:35:17.689580+00:00",
+      "cash_after": 12.9841,
+      "equity": 96.7059
+    },
+    {
+      "ts": "2026-12-03T12:35:17.691275+00:00",
+      "action": "BUY",
+      "symbol": "CRWDBUSDT",
+      "price": 260.63,
+      "stop_loss": 252.8111,
+      "take_profit": 273.6615,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 0.0,
+      "equity": 96.7059
+    }
+  ],
+  "runs": 1620,
+  "updated_at": "2026-12-03T12:35:17.691299+00:00",
+  "equity": 96.7059,
+  "total_return_pct": -3.2941
 }
