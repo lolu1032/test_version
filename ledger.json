@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.00049
+      "last_mark": 1.00075
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 0.99955
+      "last_mark": 0.99928
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -33,7 +33,7 @@
       "take_profit": 1.0514700000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-28T07:16:59.042459+00:00",
-      "last_mark": 1.0004
+      "last_mark": 1.0008
     },
     "EURUSDT": {
       "signal": "donchian_breakout",
@@ -44,18 +44,18 @@
       "take_profit": 1.1534250000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-11-26T22:20:53.236333+00:00",
-      "last_mark": 1.0871
+      "last_mark": 1.0872
     },
-    "METUSDT": {
+    "ERAUSDT": {
       "signal": "donchian_breakout",
-      "entry_price": 0.1691,
-      "units": 80.38083868250207,
-      "notional": 13.606005827038139,
-      "stop_loss": 0.164027,
-      "take_profit": 0.17755500000000002,
+      "entry_price": 0.053,
+      "units": 248.2692784065933,
+      "notional": 13.171443198748193,
+      "stop_loss": 0.05141,
+      "take_profit": 0.05565,
       "usdt_rate": 1.0,
-      "opened_at": "2026-12-07T11:43:27.462459+00:00",
-      "last_mark": 0.1691
+      "opened_at": "2026-12-08T00:48:13.907197+00:00",
+      "last_mark": 0.053
     }
   },
   "history": [
@@ -2362,6 +2362,22 @@
       "closed_at": "2026-12-07T11:43:27.461990+00:00",
       "cash_after": 13.606,
       "equity": 97.3191
+    },
+    {
+      "ts": "2026-12-08T00:48:13.906854+00:00",
+      "action": "SELL",
+      "symbol": "METUSDT",
+      "price": 0.164027,
+      "stop_loss": 0.164027,
+      "take_profit": 0.177555,
+      "reason": "stop-loss",
+      "pnl": -0.4346,
+      "return_pct": -3.1939,
+      "entry_price": 0.1691,
+      "opened_at": "2026-12-07T11:43:27.462459+00:00",
+      "closed_at": "2026-12-08T00:48:13.906876+00:00",
+      "cash_after": 13.1714,
+      "equity": 96.8951
     }
   ],
   "events": [
@@ -6456,40 +6472,68 @@
       "pnl": null,
       "cash_after": 0.0,
       "equity": 97.3191
+    },
+    {
+      "ts": "2026-12-08T00:48:13.906854+00:00",
+      "action": "SELL",
+      "symbol": "METUSDT",
+      "price": 0.164027,
+      "stop_loss": 0.164027,
+      "take_profit": 0.177555,
+      "reason": "stop-loss",
+      "pnl": -0.4346,
+      "return_pct": -3.1939,
+      "entry_price": 0.1691,
+      "opened_at": "2026-12-07T11:43:27.462459+00:00",
+      "closed_at": "2026-12-08T00:48:13.906876+00:00",
+      "cash_after": 13.1714,
+      "equity": 96.8951
+    },
+    {
+      "ts": "2026-12-08T00:48:13.907201+00:00",
+      "action": "BUY",
+      "symbol": "ERAUSDT",
+      "price": 0.053,
+      "stop_loss": 0.05141,
+      "take_profit": 0.05565,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 0.0,
+      "equity": 96.8951
     }
   ],
   "last_run_events": [
     {
-      "ts": "2026-12-07T11:43:27.461969+00:00",
+      "ts": "2026-12-08T00:48:13.906854+00:00",
       "action": "SELL",
-      "symbol": "CRWDBUSDT",
-      "price": 273.6615,
-      "stop_loss": 252.8111,
-      "take_profit": 273.6615,
-      "reason": "take-profit",
-      "pnl": 0.6219,
-      "return_pct": 4.7901,
-      "entry_price": 260.63,
-      "opened_at": "2026-12-03T12:35:17.691267+00:00",
-      "closed_at": "2026-12-07T11:43:27.461990+00:00",
-      "cash_after": 13.606,
-      "equity": 97.3191
-    },
-    {
-      "ts": "2026-12-07T11:43:27.462465+00:00",
-      "action": "BUY",
       "symbol": "METUSDT",
-      "price": 0.1691,
+      "price": 0.164027,
       "stop_loss": 0.164027,
       "take_profit": 0.177555,
+      "reason": "stop-loss",
+      "pnl": -0.4346,
+      "return_pct": -3.1939,
+      "entry_price": 0.1691,
+      "opened_at": "2026-12-07T11:43:27.462459+00:00",
+      "closed_at": "2026-12-08T00:48:13.906876+00:00",
+      "cash_after": 13.1714,
+      "equity": 96.8951
+    },
+    {
+      "ts": "2026-12-08T00:48:13.907201+00:00",
+      "action": "BUY",
+      "symbol": "ERAUSDT",
+      "price": 0.053,
+      "stop_loss": 0.05141,
+      "take_profit": 0.05565,
       "reason": "donchian_breakout",
       "pnl": null,
       "cash_after": 0.0,
-      "equity": 97.3191
+      "equity": 96.8951
     }
   ],
-  "runs": 1631,
-  "updated_at": "2026-12-07T11:43:27.462484+00:00",
-  "equity": 97.3191,
-  "total_return_pct": -2.6809
+  "runs": 1632,
+  "updated_at": "2026-12-08T00:48:13.907219+00:00",
+  "equity": 96.8951,
+  "total_return_pct": -3.1049
 }
