@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.00064
+      "last_mark": 1.0004
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 0.99957
+      "last_mark": 0.99939
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -33,7 +33,7 @@
       "take_profit": 1.0514700000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-28T07:16:59.042459+00:00",
-      "last_mark": 1.0006
+      "last_mark": 1.0005
     },
     "EURUSDT": {
       "signal": "donchian_breakout",
@@ -44,18 +44,18 @@
       "take_profit": 1.1534250000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-11-26T22:20:53.236333+00:00",
-      "last_mark": 1.0792
+      "last_mark": 1.0775
     },
-    "STRAXUSDT": {
+    "GIGGLEUSDT": {
       "signal": "donchian_breakout",
-      "entry_price": 0.00722,
-      "units": 1707.91823509897,
-      "notional": 12.343513170585148,
-      "stop_loss": 0.0070034,
-      "take_profit": 0.007581,
+      "entry_price": 19.6,
+      "units": 0.6090471459077198,
+      "notional": 11.949273333124433,
+      "stop_loss": 19.012,
+      "take_profit": 20.580000000000002,
       "usdt_rate": 1.0,
-      "opened_at": "2026-12-11T20:28:00.272714+00:00",
-      "last_mark": 0.00722
+      "opened_at": "2026-12-12T10:41:57.221476+00:00",
+      "last_mark": 19.6
     }
   },
   "history": [
@@ -2410,6 +2410,22 @@
       "closed_at": "2026-12-11T20:28:00.271971+00:00",
       "cash_after": 12.3435,
       "equity": 95.9393
+    },
+    {
+      "ts": "2026-12-12T10:41:57.221302+00:00",
+      "action": "SELL",
+      "symbol": "STRAXUSDT",
+      "price": 0.007003,
+      "stop_loss": 0.007003,
+      "take_profit": 0.007581,
+      "reason": "stop-loss",
+      "pnl": -0.3942,
+      "return_pct": -3.1939,
+      "entry_price": 0.00722,
+      "opened_at": "2026-12-11T20:28:00.272714+00:00",
+      "closed_at": "2026-12-12T10:41:57.221321+00:00",
+      "cash_after": 11.9493,
+      "equity": 95.5069
     }
   ],
   "events": [
@@ -6588,40 +6604,68 @@
       "pnl": null,
       "cash_after": 0.0,
       "equity": 95.9393
+    },
+    {
+      "ts": "2026-12-12T10:41:57.221302+00:00",
+      "action": "SELL",
+      "symbol": "STRAXUSDT",
+      "price": 0.007003,
+      "stop_loss": 0.007003,
+      "take_profit": 0.007581,
+      "reason": "stop-loss",
+      "pnl": -0.3942,
+      "return_pct": -3.1939,
+      "entry_price": 0.00722,
+      "opened_at": "2026-12-11T20:28:00.272714+00:00",
+      "closed_at": "2026-12-12T10:41:57.221321+00:00",
+      "cash_after": 11.9493,
+      "equity": 95.5069
+    },
+    {
+      "ts": "2026-12-12T10:41:57.221478+00:00",
+      "action": "BUY",
+      "symbol": "GIGGLEUSDT",
+      "price": 19.6,
+      "stop_loss": 19.012,
+      "take_profit": 20.58,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 0.0,
+      "equity": 95.5069
     }
   ],
   "last_run_events": [
     {
-      "ts": "2026-12-11T20:28:00.271948+00:00",
+      "ts": "2026-12-12T10:41:57.221302+00:00",
       "action": "SELL",
-      "symbol": "XRPUSDT",
-      "price": 0.776582,
-      "stop_loss": 0.776582,
-      "take_profit": 0.84063,
-      "reason": "stop-loss",
-      "pnl": -0.4072,
-      "return_pct": -3.1939,
-      "entry_price": 0.8006,
-      "opened_at": "2026-12-08T11:39:05.883210+00:00",
-      "closed_at": "2026-12-11T20:28:00.271971+00:00",
-      "cash_after": 12.3435,
-      "equity": 95.9393
-    },
-    {
-      "ts": "2026-12-11T20:28:00.272718+00:00",
-      "action": "BUY",
       "symbol": "STRAXUSDT",
-      "price": 0.00722,
+      "price": 0.007003,
       "stop_loss": 0.007003,
       "take_profit": 0.007581,
+      "reason": "stop-loss",
+      "pnl": -0.3942,
+      "return_pct": -3.1939,
+      "entry_price": 0.00722,
+      "opened_at": "2026-12-11T20:28:00.272714+00:00",
+      "closed_at": "2026-12-12T10:41:57.221321+00:00",
+      "cash_after": 11.9493,
+      "equity": 95.5069
+    },
+    {
+      "ts": "2026-12-12T10:41:57.221478+00:00",
+      "action": "BUY",
+      "symbol": "GIGGLEUSDT",
+      "price": 19.6,
+      "stop_loss": 19.012,
+      "take_profit": 20.58,
       "reason": "donchian_breakout",
       "pnl": null,
       "cash_after": 0.0,
-      "equity": 95.9393
+      "equity": 95.5069
     }
   ],
-  "runs": 1639,
-  "updated_at": "2026-12-11T20:28:00.272738+00:00",
-  "equity": 95.9393,
-  "total_return_pct": -4.0607
+  "runs": 1640,
+  "updated_at": "2026-12-12T10:41:57.221493+00:00",
+  "equity": 95.5069,
+  "total_return_pct": -4.4931
 }
