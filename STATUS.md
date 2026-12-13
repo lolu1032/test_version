@@ -1,10 +1,10 @@
 # 📊 Paper Trading — Live Status
 
-_Updated **2026-12-12 10:41 UTC** · run #1640 · strategy `donchian_breakout` · SL −3% / TP +5%_
+_Updated **2026-12-13 02:21 UTC** · run #1641 · strategy `donchian_breakout` · SL −3% / TP +5%_
 
 | | |
 |---|---|
-| **Equity** | 🔴 **$95.51**  (-4.49%) |
+| **Equity** | 🔴 **$95.87**  (-4.13%) |
 | Starting cash | $100.00 |
 | Idle cash | $0.00 |
 | Open positions | 5 / 5 |
@@ -15,10 +15,10 @@ _Updated **2026-12-12 10:41 UTC** · run #1640 · strategy `donchian_breakout` �
 | Symbol | Entry | Current | Unreal. PnL | Stop-loss | Take-profit |
 |---|---|---|---|---|---|
 | `USDCUSDT` | 1.00088 | 1.0004 | 🔴 -0.05% | 0.970854 | 1.05092 |
-| `USD1USDT` | 0.99991 | 0.99939 | 🔴 -0.05% | 0.969913 | 1.04991 |
+| `USD1USDT` | 0.99991 | 0.99926 | 🔴 -0.07% | 0.969913 | 1.04991 |
 | `XUSDUSDT` | 1.0014 | 1.0005 | 🔴 -0.09% | 0.971358 | 1.05147 |
-| `EURUSDT` | 1.0985 | 1.0775 | 🔴 -1.91% | 1.06554 | 1.15343 |
-| `GIGGLEUSDT` | 19.6 | 19.6 | 🟢 +0.00% | 19.012 | 20.58 |
+| `EURUSDT` | 1.0985 | 1.0778 | 🔴 -1.88% | 1.06554 | 1.15343 |
+| `GIGGLEUSDT` | 19.6 | 20.2 | 🟢 +3.06% | 19.012 | 20.58 |
 
 ## Recent closed trades (148 total)
 
