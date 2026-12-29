@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.00086
+      "last_mark": 1.00096
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 1.00023
+      "last_mark": 1.00033
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -33,7 +33,7 @@
       "take_profit": 1.0514700000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-28T07:16:59.042459+00:00",
-      "last_mark": 1.0009
+      "last_mark": 1.0011
     },
     "EURUSDT": {
       "signal": "donchian_breakout",
@@ -44,7 +44,7 @@
       "take_profit": 1.1534250000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-11-26T22:20:53.236333+00:00",
-      "last_mark": 1.0687
+      "last_mark": 1.0689
     },
     "ENAUSDT": {
       "signal": "donchian_breakout",
@@ -55,7 +55,7 @@
       "take_profit": 0.13125,
       "usdt_rate": 1.0,
       "opened_at": "2026-12-29T01:29:51.116760+00:00",
-      "last_mark": 0.125
+      "last_mark": 0.123
     }
   },
   "history": [
@@ -7118,38 +7118,9 @@
       "equity": 95.8804
     }
   ],
-  "last_run_events": [
-    {
-      "ts": "2026-12-29T01:29:51.116635+00:00",
-      "action": "SELL",
-      "symbol": "CFGUSDT",
-      "price": 0.06153,
-      "stop_loss": 0.056842,
-      "take_profit": 0.06153,
-      "reason": "take-profit",
-      "pnl": 0.568,
-      "return_pct": 4.7901,
-      "entry_price": 0.0586,
-      "opened_at": "2026-12-28T17:50:44.990037+00:00",
-      "closed_at": "2026-12-29T01:29:51.116663+00:00",
-      "cash_after": 12.4268,
-      "equity": 95.8804
-    },
-    {
-      "ts": "2026-12-29T01:29:51.116763+00:00",
-      "action": "BUY",
-      "symbol": "ENAUSDT",
-      "price": 0.125,
-      "stop_loss": 0.12125,
-      "take_profit": 0.13125,
-      "reason": "donchian_breakout",
-      "pnl": null,
-      "cash_after": 0.0,
-      "equity": 95.8804
-    }
-  ],
-  "runs": 1701,
-  "updated_at": "2026-12-29T01:29:51.116781+00:00",
-  "equity": 95.8804,
-  "total_return_pct": -4.1196
+  "last_run_events": [],
+  "runs": 1702,
+  "updated_at": "2026-12-29T08:47:14.327020+00:00",
+  "equity": 95.694,
+  "total_return_pct": -4.306
 }
