@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.00083
+      "last_mark": 1.00085
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 0.99999
+      "last_mark": 0.99983
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -44,7 +44,7 @@
       "take_profit": 166.55100000000002,
       "usdt_rate": 1.0,
       "opened_at": "2026-12-29T16:57:31.195106+00:00",
-      "last_mark": 154.66
+      "last_mark": 155.21
     },
     "RESOLVUSDT": {
       "signal": "donchian_breakout",
@@ -55,7 +55,7 @@
       "take_profit": 0.007308,
       "usdt_rate": 1.0,
       "opened_at": "2026-12-29T22:36:49.846964+00:00",
-      "last_mark": 0.00696
+      "last_mark": 0.00681
     }
   },
   "history": [
@@ -7206,38 +7206,9 @@
       "equity": 94.9672
     }
   ],
-  "last_run_events": [
-    {
-      "ts": "2026-12-29T22:36:49.846146+00:00",
-      "action": "SELL",
-      "symbol": "ENAUSDT",
-      "price": 0.12125,
-      "stop_loss": 0.12125,
-      "take_profit": 0.13125,
-      "reason": "stop-loss",
-      "pnl": -0.3969,
-      "return_pct": -3.1939,
-      "entry_price": 0.125,
-      "opened_at": "2026-12-29T01:29:51.116760+00:00",
-      "closed_at": "2026-12-29T22:36:49.846167+00:00",
-      "cash_after": 12.0299,
-      "equity": 94.9672
-    },
-    {
-      "ts": "2026-12-29T22:36:49.846968+00:00",
-      "action": "BUY",
-      "symbol": "RESOLVUSDT",
-      "price": 0.00696,
-      "stop_loss": 0.006751,
-      "take_profit": 0.007308,
-      "reason": "donchian_breakout",
-      "pnl": null,
-      "cash_after": 0.0,
-      "equity": 94.9672
-    }
-  ],
-  "runs": 1704,
-  "updated_at": "2026-12-29T22:36:49.846985+00:00",
-  "equity": 94.9672,
-  "total_return_pct": -5.0328
+  "last_run_events": [],
+  "runs": 1705,
+  "updated_at": "2026-12-30T03:01:28.942580+00:00",
+  "equity": 94.7642,
+  "total_return_pct": -5.2358
 }
