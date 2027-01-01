@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 1.00029
+      "last_mark": 1.00031
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -33,7 +33,7 @@
       "take_profit": 1.0514700000000001,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-28T07:16:59.042459+00:00",
-      "last_mark": 1.0012
+      "last_mark": 1.0011
     },
     "ENAUSDT": {
       "signal": "donchian_breakout",
@@ -44,7 +44,7 @@
       "take_profit": 0.131355,
       "usdt_rate": 1.0,
       "opened_at": "2026-12-30T10:43:49.766037+00:00",
-      "last_mark": 0.122
+      "last_mark": 0.1276
     },
     "SKDDBUSDT": {
       "signal": "donchian_breakout",
@@ -55,7 +55,7 @@
       "take_profit": 8.862,
       "usdt_rate": 1.0,
       "opened_at": "2026-12-30T18:06:19.918764+00:00",
-      "last_mark": 8.42
+      "last_mark": 8.44
     }
   },
   "history": [
@@ -7295,8 +7295,8 @@
     }
   ],
   "last_run_events": [],
-  "runs": 1713,
-  "updated_at": "2027-01-01T07:55:41.326372+00:00",
-  "equity": 94.156,
-  "total_return_pct": -5.844
+  "runs": 1714,
+  "updated_at": "2027-01-01T16:22:53.142559+00:00",
+  "equity": 94.7141,
+  "total_return_pct": -5.2859
 }
