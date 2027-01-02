@@ -1,6 +1,6 @@
 {
   "starting_cash": 100.0,
-  "cash": 11.273720657078858,
+  "cash": 0.0,
   "positions": {
     "USDCUSDT": {
       "signal": "donchian_breakout",
@@ -11,7 +11,7 @@
       "take_profit": 1.050924,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-03T20:38:04.540809+00:00",
-      "last_mark": 1.00113
+      "last_mark": 1.00105
     },
     "USD1USDT": {
       "signal": "donchian_breakout",
@@ -22,7 +22,7 @@
       "take_profit": 1.0499055,
       "usdt_rate": 1.0,
       "opened_at": "2026-07-10T15:20:28.286215+00:00",
-      "last_mark": 1.0001
+      "last_mark": 1.00025
     },
     "XUSDUSDT": {
       "signal": "donchian_breakout",
@@ -35,16 +35,27 @@
       "opened_at": "2026-07-28T07:16:59.042459+00:00",
       "last_mark": 1.0011
     },
-    "SKDDBUSDT": {
+    "HOMEUSDT": {
       "signal": "donchian_breakout",
-      "entry_price": 8.44,
-      "units": 1.9567594050622585,
-      "notional": 16.531580959685147,
-      "stop_loss": 8.1868,
-      "take_profit": 8.862,
+      "entry_price": 0.00917,
+      "units": 1557.719984797712,
+      "notional": 14.298590851446464,
+      "stop_loss": 0.008894899999999999,
+      "take_profit": 0.0096285,
       "usdt_rate": 1.0,
-      "opened_at": "2026-12-30T18:06:19.918764+00:00",
-      "last_mark": 8.76
+      "opened_at": "2027-01-02T09:54:22.707952+00:00",
+      "last_mark": 0.00917
+    },
+    "ENJUSDT": {
+      "signal": "donchian_breakout",
+      "entry_price": 0.0202,
+      "units": 707.1431812175751,
+      "notional": 14.298590851446464,
+      "stop_loss": 0.019594,
+      "take_profit": 0.02121,
+      "usdt_rate": 1.0,
+      "opened_at": "2027-01-02T09:54:22.708031+00:00",
+      "last_mark": 0.0202
     }
   },
   "history": [
@@ -2671,6 +2682,22 @@
       "closed_at": "2027-01-02T02:49:13.672317+00:00",
       "cash_after": 11.2737,
       "equity": 94.7435
+    },
+    {
+      "ts": "2027-01-02T09:54:22.707731+00:00",
+      "action": "SELL",
+      "symbol": "SKDDBUSDT",
+      "price": 8.862,
+      "stop_loss": 8.1868,
+      "take_profit": 8.862,
+      "reason": "take-profit",
+      "pnl": 0.7919,
+      "return_pct": 4.7901,
+      "entry_price": 8.44,
+      "opened_at": "2026-12-30T18:06:19.918764+00:00",
+      "closed_at": "2027-01-02T09:54:22.707756+00:00",
+      "cash_after": 28.5972,
+      "equity": 94.8989
     }
   ],
   "events": [
@@ -7313,28 +7340,92 @@
       "closed_at": "2027-01-02T02:49:13.672317+00:00",
       "cash_after": 11.2737,
       "equity": 94.7435
+    },
+    {
+      "ts": "2027-01-02T09:54:22.707731+00:00",
+      "action": "SELL",
+      "symbol": "SKDDBUSDT",
+      "price": 8.862,
+      "stop_loss": 8.1868,
+      "take_profit": 8.862,
+      "reason": "take-profit",
+      "pnl": 0.7919,
+      "return_pct": 4.7901,
+      "entry_price": 8.44,
+      "opened_at": "2026-12-30T18:06:19.918764+00:00",
+      "closed_at": "2027-01-02T09:54:22.707756+00:00",
+      "cash_after": 28.5972,
+      "equity": 94.8989
+    },
+    {
+      "ts": "2027-01-02T09:54:22.707954+00:00",
+      "action": "BUY",
+      "symbol": "HOMEUSDT",
+      "price": 0.00917,
+      "stop_loss": 0.008895,
+      "take_profit": 0.009628,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 14.2986,
+      "equity": 94.8989
+    },
+    {
+      "ts": "2027-01-02T09:54:22.708033+00:00",
+      "action": "BUY",
+      "symbol": "ENJUSDT",
+      "price": 0.0202,
+      "stop_loss": 0.019594,
+      "take_profit": 0.02121,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 0.0,
+      "equity": 94.8989
     }
   ],
   "last_run_events": [
     {
-      "ts": "2027-01-02T02:49:13.672295+00:00",
+      "ts": "2027-01-02T09:54:22.707731+00:00",
       "action": "SELL",
-      "symbol": "ENAUSDT",
-      "price": 0.121347,
-      "stop_loss": 0.121347,
-      "take_profit": 0.131355,
-      "reason": "stop-loss",
-      "pnl": -0.372,
-      "return_pct": -3.1939,
-      "entry_price": 0.1251,
-      "opened_at": "2026-12-30T10:43:49.766037+00:00",
-      "closed_at": "2027-01-02T02:49:13.672317+00:00",
-      "cash_after": 11.2737,
-      "equity": 94.7435
+      "symbol": "SKDDBUSDT",
+      "price": 8.862,
+      "stop_loss": 8.1868,
+      "take_profit": 8.862,
+      "reason": "take-profit",
+      "pnl": 0.7919,
+      "return_pct": 4.7901,
+      "entry_price": 8.44,
+      "opened_at": "2026-12-30T18:06:19.918764+00:00",
+      "closed_at": "2027-01-02T09:54:22.707756+00:00",
+      "cash_after": 28.5972,
+      "equity": 94.8989
+    },
+    {
+      "ts": "2027-01-02T09:54:22.707954+00:00",
+      "action": "BUY",
+      "symbol": "HOMEUSDT",
+      "price": 0.00917,
+      "stop_loss": 0.008895,
+      "take_profit": 0.009628,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 14.2986,
+      "equity": 94.8989
+    },
+    {
+      "ts": "2027-01-02T09:54:22.708033+00:00",
+      "action": "BUY",
+      "symbol": "ENJUSDT",
+      "price": 0.0202,
+      "stop_loss": 0.019594,
+      "take_profit": 0.02121,
+      "reason": "donchian_breakout",
+      "pnl": null,
+      "cash_after": 0.0,
+      "equity": 94.8989
     }
   ],
-  "runs": 1716,
-  "updated_at": "2027-01-02T02:49:13.674475+00:00",
-  "equity": 94.7435,
-  "total_return_pct": -5.2565
+  "runs": 1717,
+  "updated_at": "2027-01-02T09:54:22.708050+00:00",
+  "equity": 94.8989,
+  "total_return_pct": -5.1011
 }
